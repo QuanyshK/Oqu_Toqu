@@ -36,10 +36,6 @@ Using Sci-Hub may be illegal in your country and could pose security and ethical
 |Networking|Retrofit, OkHttp, LoggingInterceptor|
 |Testing|JUnit, mockk, kotlinx.coroutines.test|
 
-## 📸 Demo
-
-https://github.com/user-attachments/assets/02159028-fd1b-475d-ab81-fe4420cc3472
-
 ## 🤝 Contributing
 
 We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to report bugs, suggest enhancements, and submit pull requests.
